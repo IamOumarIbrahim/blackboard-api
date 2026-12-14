@@ -12,11 +12,11 @@
 
 ## What it does
 
-- **Automates downloads:** Fetches lecture slides, assignments, and nested folder structures from Blackboard Ultra course sites.
-- **Indexes web links:** Generates a structured markdown file (`_links_index.md`) for external links, recorded videos, and non-downloadable items.
-- **Runs headless:** Connects directly via Representational State Transfer (REST) application programming interface (API) endpoints using saved cookies, avoiding heavy browser automation.
-- **Accelerates transfers:** Uses multi-threaded parallel downloads with automatic retries and skip logic for existing files.
-- **Filters content:** Targets specific academic terms or individual courses using flexible substring matching.
+- **Automates downloads:** Fetches slides, assignments, and folders from Blackboard Ultra.
+- **Indexes web links:** Exports external links and videos to markdown.
+- **Runs headless:** Connects via REST endpoints using saved cookies.
+- **Accelerates transfers:** Parallel downloads with retries and duplicate skipping.
+- **Filters content:** Targets terms or courses using substring matching.
 
 ## Quick start
 
